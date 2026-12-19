@@ -1,0 +1,23 @@
+newmtl M_Top
+Kd 1 1 1
+map_Kd M_Top.png
+
+newmtl M_middle
+Kd 1 1 1
+map_Kd M_middle.png
+
+newmtl Bpttom01
+Kd 1 1 1
+map_Kd Bpttom01.png
+
+newmtl M_Top02
+Kd 1 1 1
+map_Kd M_Top02.png
+
+newmtl M_bottom02
+Kd 1 1 1
+map_Kd M_bottom02.png
+
+newmtl Plane.296__0
+Kd 1 1 1
+
